@@ -8,3 +8,8 @@ Write a code "Hello World - 7376222IT123 - DEEPAK S" in node.js
 Output of code is
 ![image](https://github.com/deepak76959/7376222IT123/assets/153415925/de4b620a-7d17-4f45-b393-36f40bab568c)
 
+executing DEEPAK S IN Angular.js
+![image](https://github.com/deepak76959/7376222IT123/assets/153415925/d9ec88e4-1853-4f4d-b665-c16c85efdc3b)
+![image](https://github.com/deepak76959/7376222IT123/assets/153415925/54d4fa48-05d6-4f57-be45-edbf88d706f1)
+
+![image](https://github.com/deepak76959/7376222IT123/assets/153415925/03535cba-1572-4879-8814-d5a5fb8cf963)
