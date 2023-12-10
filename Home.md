@@ -15,4 +15,7 @@ executing the code in express.js
 ![image](https://github.com/deepak76959/7376222IT123/assets/153415925/03535cba-1572-4879-8814-d5a5fb8cf963)
 assignment
 ![image](https://github.com/deepak76959/7376222IT123/assets/153415925/fd34caf4-a83c-4ddd-8c7f-a66f0c7051d3)
+installing git 
+![image](https://github.com/deepak76959/7376222IT123/assets/153415925/3293a0bc-b210-4dc7-8845-b11ed06a3016)
+
 
