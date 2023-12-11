@@ -17,5 +17,8 @@ assignment
 ![image](https://github.com/deepak76959/7376222IT123/assets/153415925/fd34caf4-a83c-4ddd-8c7f-a66f0c7051d3)
 installing git 
 ![image](https://github.com/deepak76959/7376222IT123/assets/153415925/3293a0bc-b210-4dc7-8845-b11ed06a3016)
+Installing mongoDB 
+![image](https://github.com/deepak76959/7376222IT123/assets/153415925/cbbff9e1-83cc-406f-8820-5cbf091cf4ed)
+
 
 
