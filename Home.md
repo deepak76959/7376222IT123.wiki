@@ -37,6 +37,14 @@ creat server.js in vscode
 ![image](https://github.com/deepak76959/7376222IT123/assets/153415925/d353ea01-be51-4687-aeda-0de85c9aa410)
 output of the code
 ![image](https://github.com/deepak76959/7376222IT123/assets/153415925/53b3caf3-f5ca-4c4a-bb57-c8a1de3142f9)
+connecting the backend express with mongodb 
+![image](https://github.com/deepak76959/7376222IT123/assets/153415925/1dcc4bc2-ae1f-4534-bac3-dd9ee05a83e7)
+the output is
+![image](https://github.com/deepak76959/7376222IT123/assets/153415925/e53fc0a6-9090-41ed-afcc-3fdeb100ee23)
+connecting the localhost in postman 
+![image](https://github.com/deepak76959/7376222IT123/assets/153415925/ccdc4030-b59c-4a58-8f8c-a47fe7d2d5a0)
+connecting postman to mongodb
+![image](https://github.com/deepak76959/7376222IT123/assets/153415925/b9073f1d-83ce-4402-adc4-128af0b8980b)
 
 
 
